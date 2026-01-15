@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "245944636442",
+    "project_id": "event-tikika-app",
+    "storage_bucket": "event-tikika-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245944636442:android:4f14aa72f5421009cc2da3",
+        "android_client_info": {
+          "package_name": "com.example.event_tikika_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxXTq3uLWpHTrsX_Wv5vo0sdUjiWN2sBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
